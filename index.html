@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A lively one-page F&B restaurant website with original food imagery, animated ticker, menu, and reservation flow.">
+    <title>Fry & Hearth | Fresh F&B Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="ticker" aria-label="Restaurant announcement">
+      <div class="ticker__track">
+        <span>Open tonight until 10 PM</span>
+        <span>Fresh fries every batch</span>
+        <span>New citrus spritz on tap</span>
+        <span>Open tonight until 10 PM</span>
+        <span>Fresh fries every batch</span>
+        <span>New citrus spritz on tap</span>
+      </div>
+    </div>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Fry and Hearth home">
+        <span class="brand__mark" aria-hidden="true">F&H</span>
+        <span>Fry & Hearth</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#visit">Visit</a>
+        <a href="#booking">Reserve</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <svg class="doodle doodle--fries" viewBox="0 0 128 128" aria-hidden="true">
+          <path d="M22 48 78 20l28 18-60 32z"></path>
+          <path d="M32 61 83 34"></path>
+          <path d="M46 69 98 42"></path>
+          <path d="M26 52 39 108h54l14-70"></path>
+          <path d="M42 22v35M59 18v31M77 23v30"></path>
+        </svg>
+        <svg class="doodle doodle--burger" viewBox="0 0 128 128" aria-hidden="true">
+          <path d="M20 62c3-23 23-34 44-34s41 11 44 34z"></path>
+          <path d="M24 76h80"></path>
+          <path d="M28 90c16 12 56 12 72 0"></path>
+          <path d="M36 62c8 7 14 7 22 0 8 7 14 7 22 0 8 7 14 7 22 0"></path>
+          <path d="M46 44h2M64 38h2M82 45h2"></path>
+        </svg>
+        <svg class="doodle doodle--chip-a" viewBox="0 0 128 128" aria-hidden="true">
+          <path d="M20 71 90 30l18 27-70 41z"></path>
+          <path d="M28 73 96 35"></path>
+          <path d="m90 30 4 28 14-1"></path>
+        </svg>
+        <svg class="doodle doodle--chip-b" viewBox="0 0 128 128" aria-hidden="true">
+          <path d="M20 71 90 30l18 27-70 41z"></path>
+          <path d="M28 73 96 35"></path>
+          <path d="m90 30 4 28 14-1"></path>
+        </svg>
+
+        <div class="hero__inner">
+          <div class="hero__copy" data-reveal>
+            <p class="eyebrow">Neighborhood F&B restaurant</p>
+            <h1>
+              <span>Fry & Hearth</span>
+              <em>always hot</em>
+            </h1>
+            <p class="hero__text">Crisp fries, juicy burgers, bright drinks, and a counter that feels like the best part of the block.</p>
+            <div class="hero__actions" aria-label="Hero actions">
+              <a class="button button--primary" href="#menu">View menu</a>
+              <a class="button button--ghost" href="#visit">Get route</a>
+            </div>
+            <dl class="hero-stats">
+              <div>
+                <dt>Since</dt>
+                <dd>2026</dd>
+              </div>
+              <div>
+                <dt>Kitchen</dt>
+                <dd>11 AM - 10 PM</dd>
+              </div>
+              <div>
+                <dt>Pickup</dt>
+                <dd>15 min</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-photo" data-reveal>
+            <img src="assets/restaurant-hero.png" alt="Golden fries and a burger on a warm restaurant counter">
+            <figcaption>
+              <strong>Tonight's stack</strong>
+              fries, burger, sauces
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="photo-stack" aria-hidden="true" data-reveal>
+          <div class="photo-card photo-card--one">
+            <img src="assets/restaurant-hero.png" alt="">
+          </div>
+          <div class="photo-card photo-card--two">
+            <img src="assets/restaurant-hero.png" alt="">
+          </div>
+        </div>
+        <div class="section-copy" data-reveal>
+          <p class="eyebrow">Come hungry</p>
+          <h2>Built for quick lunches, late cravings, and easy nights out.</h2>
+          <p>We keep the menu short, the oil clean, and the service warm. Order at the counter, pull up a seat, or grab a bag for the walk home.</p>
+          <blockquote>"The kind of place where the fries arrive loud, golden, and impossible to share fairly."</blockquote>
+        </div>
+      </section>
+
+      <section class="reasons section section--cream" aria-label="Restaurant highlights">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Why people come back</p>
+          <h2>Fast food with a proper restaurant pulse.</h2>
+        </div>
+        <div class="reason-grid">
+          <article class="reason-card" data-reveal>
+            <span class="reason-card__num">01</span>
+            <h3>Fresh-cut rhythm</h3>
+            <p>Small batches keep every cone crisp from first bite to last.</p>
+          </article>
+          <article class="reason-card" data-reveal>
+            <span class="reason-card__num">02</span>
+            <h3>Sauces made daily</h3>
+            <p>House mayo, pepper gravy, tomato relish, and rotating heat.</p>
+          </article>
+          <article class="reason-card" data-reveal>
+            <span class="reason-card__num">03</span>
+            <h3>Real counter energy</h3>
+            <p>Quick pickup, relaxed dining, and a team that knows the regulars.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="specials" aria-label="Restaurant specials">
+        <div class="specials__track">
+          <article class="special-card special-card--image" data-reveal>
+            <img src="assets/restaurant-hero.png" alt="Fries and burger special">
+          </article>
+          <article class="special-card special-card--red" data-reveal>
+            <span>Limited</span>
+            <h2>Smoked cheddar burger</h2>
+            <p>Charred beef, pickled tomato, house mayo, and a side of skin-on fries.</p>
+            <strong>$14.50</strong>
+          </article>
+          <article class="special-card special-card--mint" data-reveal>
+            <span>Gift cards</span>
+            <h2>A good excuse to bring friends.</h2>
+            <p>Digital cards for birthdays, team lunches, and last-minute saves.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu section" id="menu">
+        <div class="menu__intro" data-reveal>
+          <p class="eyebrow">Menu</p>
+          <h2>Short, sharp, and made for repeat orders.</h2>
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="menu-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-fries" id="tab-fries" data-menu-tab="fries">Fries</button>
+            <button class="menu-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-burgers" id="tab-burgers" data-menu-tab="burgers">Burgers</button>
+            <button class="menu-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-drinks" id="tab-drinks" data-menu-tab="drinks">Drinks</button>
+          </div>
+        </div>
+
+        <div class="menu__layout">
+          <aside class="monthly" data-reveal>
+            <p class="eyebrow">Plate of the month</p>
+            <h3>Firecracker fries</h3>
+            <p>Double-fried potatoes, chili crisp, scallions, lime, and cool herb mayo.</p>
+            <strong>$8.90</strong>
+          </aside>
+
+          <div class="menu-panels" data-reveal>
+            <div class="menu-panel is-active" role="tabpanel" id="panel-fries" aria-labelledby="tab-fries" data-menu-panel="fries">
+              <div class="menu-row"><span>House fries</span><span>$4.20</span></div>
+              <div class="menu-row"><span>Truffle salt fries</span><span>$5.80</span></div>
+              <div class="menu-row"><span>Loaded cheese fries</span><span>$7.40</span></div>
+              <div class="menu-row"><span>Firecracker fries</span><span>$8.90</span></div>
+              <div class="menu-row"><span>Family cone</span><span>$12.00</span></div>
+            </div>
+            <div class="menu-panel" role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers" data-menu-panel="burgers" hidden>
+              <div class="menu-row"><span>Classic hearth burger</span><span>$10.50</span></div>
+              <div class="menu-row"><span>Smoked cheddar burger</span><span>$14.50</span></div>
+              <div class="menu-row"><span>Crispy chicken stack</span><span>$12.80</span></div>
+              <div class="menu-row"><span>Mushroom melt</span><span>$11.90</span></div>
+              <div class="menu-row"><span>Kids slider duo</span><span>$7.20</span></div>
+            </div>
+            <div class="menu-panel" role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" data-menu-panel="drinks" hidden>
+              <div class="menu-row"><span>Lemon iced tea</span><span>$3.80</span></div>
+              <div class="menu-row"><span>Citrus spritz</span><span>$5.40</span></div>
+              <div class="menu-row"><span>Cold brew cola</span><span>$4.20</span></div>
+              <div class="menu-row"><span>House ginger soda</span><span>$4.60</span></div>
+              <div class="menu-row"><span>Sparkling water</span><span>$2.80</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div class="visit__image" aria-hidden="true"></div>
+        <div class="visit__content" data-reveal>
+          <p class="eyebrow">Visit</p>
+          <h2>Walk in, order loud, leave happy.</h2>
+          <p>18 Market Lane, Singapore 088533</p>
+          <div class="visit__details">
+            <span>Mon - Thu: 11 AM - 9 PM</span>
+            <span>Fri - Sun: 11 AM - 10 PM</span>
+            <span>Takeaway and dine-in</span>
+          </div>
+          <a class="button button--primary" href="https://maps.google.com/?q=18%20Market%20Lane%20Singapore" target="_blank" rel="noreferrer">Open route</a>
+        </div>
+      </section>
+
+      <section class="booking section section--cream" id="booking">
+        <div class="section-copy" data-reveal>
+          <p class="eyebrow">Reserve</p>
+          <h2>Save a table or let us prep your pickup.</h2>
+          <p>Choose a time and party size. The form confirms instantly for the demo site.</p>
+        </div>
+        <form class="booking-form" data-reveal>
+          <label>
+            Name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            Time
+            <input type="time" name="time" required>
+          </label>
+          <label>
+            Guests
+            <select name="guests" required>
+              <option value="2">2 guests</option>
+              <option value="4">4 guests</option>
+              <option value="6">6 guests</option>
+              <option value="8">8 guests</option>
+            </select>
+          </label>
+          <button class="button button--primary" type="submit">Confirm table</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Fry & Hearth</span>
+      <span>Fresh fries, burgers, and drinks</span>
+      <span id="year"></span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
